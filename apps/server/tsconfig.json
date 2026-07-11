@@ -1,18 +1,27 @@
 {
   "compilerOptions": {
-    "target": "ES2020",
-    "module": "commonjs",
-    "lib": ["ES2020"],
-    "outDir": "./dist",
+    "target": "ES2022",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+
     "rootDir": "./src",
+    "outDir": "./dist",
+
     "strict": true,
+    "noImplicitAny": true,
+
     "esModuleInterop": true,
-    "skipLibCheck": true,
+    "allowSyntheticDefaultImports": true,
+
     "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+
     "resolveJsonModule": true,
-    "moduleResolution": "node",
+
+    "sourceMap": true,
+
     "types": ["node"]
   },
-  "include": ["src/**/*"],
+  "include": ["src"],
   "exclude": ["node_modules", "dist"]
 }
