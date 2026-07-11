@@ -1,11 +1,12 @@
 {
-  "name": "skillbridge-backend",
+  "name": "skillbridge-server",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "index.ts",
   "scripts": {
-    "dev": "nodemon src/server.ts",
-    "start": "node src/server.ts"
+    "dev": "nodemon --exec ts-node src/app/server.ts",
+    "start": "node src/app/server.ts",
+    "build": "tsc"
   },
   "keywords": [],
   "author": "",
@@ -21,13 +22,9 @@
     "mongodb": "^7.5.0"
   },
   "devDependencies": {
-    "@types/bcryptjs": "^2.4.6",
-    "@types/cors": "^2.8.19",
-    "@types/express": "^5.0.6",
-    "@types/jsonwebtoken": "^9.0.10",
-    "@types/node": "^26.1.1",
+    "@types/node": "^20.11.0",
     "nodemon": "^3.1.14",
     "ts-node": "^10.9.2",
-    "typescript": "^7.0.2"
+    "typescript": "^5.3.3"
   }
 }
